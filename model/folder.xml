@@ -1,0 +1,6 @@
+<archimate:ArchimateModel
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="TEST - GD Core Services"
+    id="id-e46426dd037e44ba8e3b5ad5dcded96f"
+    purpose="Example of a core repository with reusable services (ABBs).&#xD;&#xA;&#xD;&#xA;This repository contains supplementary material for de Vries, L. and de Boer, R.C.: &quot;Towards Federated Architecture Knowledge Management: Practices for Scalable, Collaborative Modeling&quot;. In: 23rd IEEE International Conference on Software Architecture - Software Architecture in Practice (ICSA-SAiP 2026)"
+    version="5.0.0"/>
