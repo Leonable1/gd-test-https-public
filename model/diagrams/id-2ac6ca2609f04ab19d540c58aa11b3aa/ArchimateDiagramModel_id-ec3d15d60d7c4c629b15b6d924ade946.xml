@@ -283,29 +283,7 @@
   </children>
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
-      id="id-885ffd67672b4e32a9175082a5dd67e9"
-      targetConnections="id-dfbeacc5070248aabcc15babae7b245f">
-    <bounds
-        x="1404"
-        y="632"
-        width="166"
-        height="55"/>
-    <archimateElement
-        xsi:type="archimate:ApplicationService"
-        href="ApplicationService_id-dea6998f14214c64bf45df0cb7f01bc6.xml#id-dea6998f14214c64bf45df0cb7f01bc6"/>
-  </children>
-  <children
-      xsi:type="archimate:DiagramModelArchimateObject"
       id="id-5814a9cc0de843bf89f647b2bd71072a">
-    <sourceConnections
-        xsi:type="archimate:DiagramModelArchimateConnection"
-        id="id-dfbeacc5070248aabcc15babae7b245f"
-        source="id-5814a9cc0de843bf89f647b2bd71072a"
-        target="id-885ffd67672b4e32a9175082a5dd67e9">
-      <archimateRelationship
-          xsi:type="archimate:ServingRelationship"
-          href="ServingRelationship_id-5f7627048d9144e7bcea1ffb66885520.xml#id-5f7627048d9144e7bcea1ffb66885520"/>
-    </sourceConnections>
     <bounds
         x="1404"
         y="720"
